@@ -1,0 +1,15 @@
+# Environment variables (SECRET)
+.env
+
+# Node dependencies
+node_modules/
+
+# User uploads
+uploads/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
